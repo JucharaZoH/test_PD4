@@ -1,0 +1,28 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+
+# Node / React
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Окружение
+.env
+.env.local
+.env.*.local
+
+# Логи
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
