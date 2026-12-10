@@ -37,17 +37,23 @@
 
 **[Открыть прототип в Figma](https://www.figma.com/design/k8EATDTXbBOp3DbXgnIHUH/Прототип-ИС-склада?node-id=0-1&p=f)**
 
-### Экраны прототипа
+### Уровни детализации
 
-| | | |
-|:--:|:--:|:--:|
-| <img src="docs/images/prototype/login.png" width="320"><br>Вход | <img src="docs/images/prototype/workplace.png" width="320"><br>Рабочее место склада | <img src="docs/images/prototype/stock.png" width="320"><br>Остатки товаров |
-| <img src="docs/images/prototype/product-card.png" width="320"><br>Карточка товара | <img src="docs/images/prototype/filter.png" width="320"><br>Фильтр по размеру и цвету | <img src="docs/images/prototype/change-status.png" width="320"><br>Изменение статуса |
-| <img src="docs/images/prototype/new-product.png" width="320"><br>Новый товар | <img src="docs/images/prototype/edit-product.png" width="320"><br>Редактирование товара | <img src="docs/images/prototype/delete-product.png" width="320"><br>Удаление товара |
-| <img src="docs/images/prototype/report-params.png" width="320"><br>Параметры отчёта | <img src="docs/images/prototype/report.png" width="320"><br>Готовый отчёт | <img src="docs/images/prototype/notifications.png" width="320"><br>Уведомления |
-| <img src="docs/images/prototype/employees.png" width="320"><br>Сотрудники | <img src="docs/images/prototype/new-employee.png" width="320"><br>Новый сотрудник | <img src="docs/images/prototype/delete-employee.png" width="320"><br>Удаление сотрудника |
+Прототип выполнен в трёх вариантах детализации: каркасный (wireframe), монохромный и цветной.
 
-Все изображения лежат в папке [`docs/images/prototype`](docs/images/prototype).
+| Детализация | Вход | Остатки | Отчёт |
+|:--|:--:|:--:|:--:|
+| **Низкая**<br>wireframe | <img src="docs/images/prototype/low/login.png" width="260"> | <img src="docs/images/prototype/low/stock.png" width="260"> | <img src="docs/images/prototype/low/report.png" width="260"> |
+| **Средняя**<br>монохром | <img src="docs/images/prototype/medium/login.png" width="260"> | <img src="docs/images/prototype/medium/stock.png" width="260"> | <img src="docs/images/prototype/medium/report.png" width="260"> |
+| **Высокая**<br>цвет | <img src="docs/images/prototype/high/login.png" width="260"> | <img src="docs/images/prototype/high/stock.png" width="260"> | <img src="docs/images/prototype/high/report.png" width="260"> |
+
+Все остальные экраны лежат в папке [`docs/images/prototype`](docs/images/prototype) - по 15 штук в каждой из подпапок `low/`, `medium/` и `high/`:
+
+- Вход, рабочее место склада, остатки товаров
+- Карточка товара, новый товар, редактирование, удаление
+- Изменение статуса, фильтр по размеру и цвету
+- Параметры отчёта, готовый отчёт, уведомления
+- Сотрудники, новый сотрудник, удаление сотрудника
 
 ## 5. Технологический стек
 
